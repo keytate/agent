@@ -149,6 +149,7 @@ func makeTLSConfig(conf config.ServerConfig) (*tls.Config, error) {
 		CipherSuites: ciphers,
 		MinVersion:   tls.VersionTLS12,
 		CurvePreferences: []tls.CurveID{
+			tls.X25519MLKEM768,
 			tls.CurveP256,
 			tls.X25519,
 			tls.CurveP384,
